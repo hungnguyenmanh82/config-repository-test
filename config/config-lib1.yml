@@ -1,4 +1,5 @@
 # dùng @ConfigurationProperties để map thông tin sau với JavaObject
+# test branch2
 lib1:
     param1: value1
     param2: value2
